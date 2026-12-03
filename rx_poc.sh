@@ -19,3 +19,6 @@ TZ='Morocco/Casablanca'
 day=$(TZ='Morocco/Casablanca' date -u +%d)
 month=$(TZ='Morroco/Casablanca' date +%m)
 year=$(TZ='Moroco/Casablanca' date +%Y)
+
+record=$(echo -e "$year\t$month\t$day\tobs_temp\t$fc_temp C")
+echo "$record">>rx_pro.log
