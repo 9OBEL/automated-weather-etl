@@ -11,3 +11,11 @@ echo "The current Temprature of $city:$obs_temp"
 fc_temp=$(curl -s wttr.in/$city?T | head -23 | tail -1 | grep '°.' | cut -d 'C' -f2 | grep -Eo -e '-?[[:digit:]].*')
 echo "The forecastd temprature for noon tommorrow for $city :$fc_temp C"
 
+#assign the coutnry and city to variable Tz 
+TZ='Morocco/Casablanca'
+
+#using the command subsition to store the current  day etc
+
+day=$(TZ='Morocco/Casablanca' date -u +%d)
+month=$(TZ='Morroco/Casablanca' date +%m)
+year=$(TZ='Moroco/Casablanca' date +%Y)
